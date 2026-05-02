@@ -375,10 +375,3 @@ ecommerce/
 ├── docker-compose.yaml
 ├── .env               # Template — copy to backend/.env
 └── README.md
-```
-
----
-
-## Academic Integrity
-
-All code in this repository was written by the project team. External libraries used are listed in each `package.json` file. No tutorial code was copied without understanding and attribution.
